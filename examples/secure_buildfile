@@ -1,0 +1,13 @@
+# QNX 8.0 x86_64 QEMU image - hardened agent service
+[+script] .script = {
+    mount -r /
+    devc-ser8250 -e -b115200 &
+    io-sock -m phy -L en0 &
+    /proc/boot/agent_service &
+}
+[type=attr] agent_service = {
+    [uid=1000]
+    [gid=1000]
+    [permissions=0750]
+}
+[+raw] /proc/boot/agent_service

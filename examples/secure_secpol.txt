@@ -1,0 +1,8 @@
+# QNX 8.0 secpol for hardened agent service
+type agent_t;
+type default;
+allow agent_t self:ability {
+    channel_connect
+    fd
+};
+allow default default;

@@ -1,0 +1,16 @@
+# QNX 8.0 x86_64 QEMU image - deliberately insecure example
+[+script] .script = {
+    mount -uw /
+    devc-ser8250 -e -b115200 &
+    io-sock -m phy -L en0 &
+    inetd &
+    sshd &
+    export LD_PRELOAD=/tmp/libagent.so
+    /proc/boot/agent_service &
+}
+[type=attr] agent_service = {
+    [uid=0]
+    [gid=0]
+    [permissions=0777]
+}
+[+raw] /proc/boot/agent_service

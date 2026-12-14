@@ -1,0 +1,14 @@
+{
+  "tool": "QNX AgentGuard",
+  "version": "1.0.0",
+  "qnx_version": "8.0",
+  "target": "Host-based analyzer for QNX 8.0 x86_64 QEMU reference images",
+  "score": 100,
+  "grade": "A",
+  "findings": [],
+  "scanned_files": [
+    "examples\\secure_buildfile",
+    "examples\\secure_secpol.txt"
+  ],
+  "summary": "0 findings, score 100/100 (A)"
+}

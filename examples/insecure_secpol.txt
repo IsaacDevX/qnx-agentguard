@@ -1,0 +1,11 @@
+# QNX 8.0 secpol - deliberately over-privileged example
+type agent_t;
+type default;
+allow * self:ability {
+    setuid
+    setgid
+    network/connect
+    network/bind
+    spawn
+};
+allow agent_t *;
