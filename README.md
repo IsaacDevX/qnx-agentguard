@@ -2,7 +2,7 @@
 
 **Host-based security posture analyzer for QNX 8.0 AI-agent workloads.**
 
-QNX AgentGuard parses a QNX 8.0 `mkifs` buildfile and `secpol.txt`, scores the image, and maps each finding to a QNX control and OWASP LLM06 (Excessive Agency).
+QNX runs in 275 million vehicles and safety-critical systems. As AI agents are deployed on QNX, their images and security policies must be least-privilege. QNX AgentGuard parses a QNX 8.0 `mkifs` buildfile and `secpol.txt`, scores the image, and maps each finding to a QNX control and OWASP LLM06 (Excessive Agency).
 
 ## QNX connection
 
@@ -15,8 +15,4 @@ QNX AgentGuard parses a QNX 8.0 `mkifs` buildfile and `secpol.txt`, scores the i
 ## Quick start
 
 ```bash
-python qnx_agentguard.py \
-  --buildfile examples/insecure_buildfile \
-  --secpol examples/insecure_secpol.txt \
-  --md reports/insecure.md \
-  --json reports/insecure.json
+python qnx_agentguard.py --buildfile examples/insecure_buildfile --secpol examples/insecure_secpol.txt --md reports/insecure.md --json reports/insecure.json
